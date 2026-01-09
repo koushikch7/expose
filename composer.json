@@ -40,7 +40,7 @@
         "nyholm/psr7": "^1.2",
         "phpunit/phpunit": "^8.5",
         "ratchet/pawl": "^0.3.4",
-        "react/http": "^0.8.6",
+        "react/http": "^1.9.0",
         "react/stream": "^1.1.1",
         "react/socket": "^1.4",
         "riverline/multipart-parser": "^2.0",
